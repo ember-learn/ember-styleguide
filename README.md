@@ -10,7 +10,7 @@ This addon is intended to provide basic components for easier style coordination
 ## Compatibility
 
 * Ember.js v4.12 or above
-* Node.js v20 or above
+* Node.js v24 or above
 
 <details>
 <summary>Ember.js 3.28 to 4.11</summary>
