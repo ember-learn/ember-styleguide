@@ -45,6 +45,14 @@ Import the addon's styles in your app's CSS (e.g., `app/styles/app.css`):
 
 The addon provides components like `<EsHeader>`, `<EsFooter>`, `<EsCard>`, `<EsNote>`, etc. See the demo app for usage examples.
 
+## Upgrading from ember-styleguide 11
+
+Version 12 is a v2 addon. These features of version 11 are gone:
+
+* Public URLs. The addon no longer adds `/fonts/*`, `/images/*`, `/ember-logo.png`, or `/emberconf.jpg` to your app. The styles and components refer to their files by relative paths, so your bundler includes them. To link a file in your own code, import it from `ember-styleguide/assets/*`, for example `ember-styleguide/assets/ember-logo.png`.
+* The PostCSS setup. The addon no longer sets `postcssOptions` for your app. If your own CSS uses `postcss-import` or `postcss-preset-env` (for example, for nesting), add them to your app's PostCSS config.
+* The font preload. The addon no longer adds a `<link rel="preload">` for `Inter-roman.var.woff2` to `index.html`. To keep the preload, add the link to your app. The font is at `ember-styleguide/assets/fonts/Inter-roman.var.woff2`.
+
 ## Contributing
 
 See the [Contributing](CONTRIBUTING.md) guide for details.
