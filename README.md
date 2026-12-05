@@ -47,9 +47,12 @@ The addon provides components like `<EsHeader>`, `<EsFooter>`, `<EsCard>`, `<EsN
 
 ## Upgrading from ember-styleguide 11
 
-Version 12 is a v2 addon. These features of version 11 are gone:
+Version 12 is a v2 addon.
 
-* Public URLs. The addon no longer adds `/fonts/*`, `/images/*`, `/ember-logo.png`, or `/emberconf.jpg` to your app. The styles and components refer to their files by relative paths, so your bundler includes them. To link a file in your own code, import it from `ember-styleguide/assets/*`, for example `ember-styleguide/assets/ember-logo.png`.
+The addon still serves its files at the version 11 URLs: `/fonts/*`, `/images/*`, `/ember-logo.png`, and `/emberconf.jpg`. Apps on `@embroider/vite` get these URLs only if `vite.config.mjs` uses the `assets()` plugin from `@embroider/vite`. The styles and components do not need these URLs. In new code, import the file from `ember-styleguide/assets/*`, for example `ember-styleguide/assets/ember-logo.png`.
+
+These features of version 11 are gone:
+
 * The PostCSS setup. The addon no longer sets `postcssOptions` for your app. If your own CSS uses `postcss-import` or `postcss-preset-env` (for example, for nesting), add them to your app's PostCSS config.
 * The font preload. The addon no longer adds a `<link rel="preload">` for `Inter-roman.var.woff2` to `index.html`. To keep the preload, add the link to your app. The font is at `ember-styleguide/assets/fonts/Inter-roman.var.woff2`.
 

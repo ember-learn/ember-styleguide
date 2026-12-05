@@ -50,6 +50,11 @@ export default {
     }),
     addon.keepAssets(['**/*.css']),
     copyAssets(),
+    /**
+     * Version 11 served src/assets at the root of the app, and the guides use these URLs,
+     * for example /images/mascots/zoey.png.
+     */
+    addon.publicAssets('src/assets', { namespace: '' }),
     addon.clean(),
   ],
 };

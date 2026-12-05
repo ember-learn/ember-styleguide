@@ -133,6 +133,33 @@
       "./components/es-sidebar.js": "./dist/_app_/components/es-sidebar.js",
       "./services/navbar.js": "./dist/_app_/services/navbar.js",
       "./services/progress.js": "./dist/_app_/services/progress.js"
+    },
+    "public-assets": {
+      "./src/assets/ember-logo.png": "/ember-logo.png",
+      "./src/assets/emberconf.jpg": "/emberconf.jpg",
+      "./src/assets/fonts/Inter-ExtraLight.woff": "/fonts/Inter-ExtraLight.woff",
+      "./src/assets/fonts/Inter-ExtraLight.woff2": "/fonts/Inter-ExtraLight.woff2",
+      "./src/assets/fonts/Inter-Italic.woff": "/fonts/Inter-Italic.woff",
+      "./src/assets/fonts/Inter-Italic.woff2": "/fonts/Inter-Italic.woff2",
+      "./src/assets/fonts/Inter-Regular.woff": "/fonts/Inter-Regular.woff",
+      "./src/assets/fonts/Inter-Regular.woff2": "/fonts/Inter-Regular.woff2",
+      "./src/assets/fonts/Inter-SemiBold.woff": "/fonts/Inter-SemiBold.woff",
+      "./src/assets/fonts/Inter-SemiBold.woff2": "/fonts/Inter-SemiBold.woff2",
+      "./src/assets/fonts/Inter-SemiBoldItalic.woff": "/fonts/Inter-SemiBoldItalic.woff",
+      "./src/assets/fonts/Inter-SemiBoldItalic.woff2": "/fonts/Inter-SemiBoldItalic.woff2",
+      "./src/assets/fonts/Inter-roman.var.woff2": "/fonts/Inter-roman.var.woff2",
+      "./src/assets/images/arrow-icon.svg": "/images/arrow-icon.svg",
+      "./src/assets/images/boxes-bottom-continued.svg": "/images/boxes-bottom-continued.svg",
+      "./src/assets/images/boxes-bottom-light.svg": "/images/boxes-bottom-light.svg",
+      "./src/assets/images/boxes-bottom.svg": "/images/boxes-bottom.svg",
+      "./src/assets/images/boxes-top.svg": "/images/boxes-top.svg",
+      "./src/assets/images/ember-logo-white.svg": "/images/ember-logo-white.svg",
+      "./src/assets/images/ember-logo.svg": "/images/ember-logo.svg",
+      "./src/assets/images/mascots/tomster.png": "/images/mascots/tomster.png",
+      "./src/assets/images/mascots/zoey.png": "/images/mascots/zoey.png",
+      "./src/assets/images/quotes.svg": "/images/quotes.svg",
+      "./src/assets/images/swipe-bottom.svg": "/images/swipe-bottom.svg",
+      "./src/assets/images/swipe-top.svg": "/images/swipe-top.svg"
     }
   }
 }
