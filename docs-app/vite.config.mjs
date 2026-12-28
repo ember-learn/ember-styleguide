@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
 import { extensions, ember, hbs } from '@embroider/vite';
 import { babel } from '@rollup/plugin-babel';
-import { kolay } from 'kolay/vite';
+import { docs } from 'kolay/vite';
 import rehypeShiki from '@shikijs/rehype';
 
 export default defineConfig({
@@ -18,7 +18,7 @@ export default defineConfig({
   plugins: [
     hbs(),
     ember(),
-    kolay({
+    docs({
       rehypePlugins: [
         [
           rehypeShiki,

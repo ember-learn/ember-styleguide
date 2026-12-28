@@ -2,7 +2,7 @@
 
 A lot of the ember websites use markdown to render all or part of the page which means that we can use standard styles to render. This page is intended to be a reference implementation of all the styles that would apply to standard markdown and are supported by the Ember styleguide.
 
-```md live
+```md live preview
 # Header 1
 
 This is my initial paragraph, but an introduction
