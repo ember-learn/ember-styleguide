@@ -4,5 +4,7 @@ allowBuilds:
   "@percy/core": false
   core-js: false
   protobufjs: false
+minimumReleaseAgeExclude:
+  - kolay@6.1.0
 overrides:
   "@glimmer/component": $@glimmer/component

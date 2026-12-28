@@ -357,8 +357,8 @@ importers:
         specifier: ^0.1.0
         version: 0.1.1(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1)
       kolay:
-        specifier: ^6.0.5
-        version: 6.0.5(@babel/core@7.29.0(supports-color@8.1.1))(@codemirror/lang-css@6.3.1)(@ember/test-helpers@5.8.0(@babel/core@7.29.0(supports-color@8.1.1))(@glint/template@1.11.2)(supports-color@8.1.1))(@lezer/javascript@1.5.4)(@lezer/lr@1.4.8)(encoding@0.1.13)(rollup@4.60.0)(supports-color@8.1.1)(typescript@5.9.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.9.1)(@types/node@25.5.0)(terser@5.46.1)(yaml@2.8.3))
+        specifier: ^6.1.0
+        version: 6.1.0(@babel/core@7.29.0(supports-color@8.1.1))(@codemirror/lang-css@6.3.1)(@ember/test-helpers@5.8.0(@babel/core@7.29.0(supports-color@8.1.1))(@glint/template@1.11.2)(supports-color@8.1.1))(@lezer/javascript@1.5.4)(@lezer/lr@1.4.8)(encoding@0.1.13)(rollup@4.60.0)(supports-color@8.1.1)(typescript@5.9.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.9.1)(@types/node@25.5.0)(terser@5.46.1)(yaml@2.8.3))
       shiki:
         specifier: ^4.0.2
         version: 4.0.2
@@ -4481,8 +4481,8 @@ packages:
   known-css-properties@0.37.0:
     resolution: {integrity: sha512-JCDrsP4Z1Sb9JwG0aJ8Eo2r7k4Ou5MwmThS/6lcIe1ICyb7UBJKGRIUUdqc2ASdE/42lgz6zFUnzAIhtXnBVrQ==}
 
-  kolay@6.0.5:
-    resolution: {integrity: sha512-qjz545TpAx3BhPxIwDNgPNBaFsyZlzuDm0V0zMufRgSjDoDjZ/783S71XWL/NEFMOg0GHAFcGXI96iyaY7/QBw==}
+  kolay@6.1.0:
+    resolution: {integrity: sha512-1DrONsH/01Gq2KAnyUArrBomHx+m0MP8a1qf40ZHhRTs5kn+kZDGqmd0FZ13Z4Mi1/l53IpBmQeXuYXXvNh96g==}
     engines: {node: '>= 18'}
 
   ky@1.14.3:
@@ -11933,7 +11933,7 @@ snapshots:
 
   known-css-properties@0.37.0: {}
 
-  kolay@6.0.5(@babel/core@7.29.0(supports-color@8.1.1))(@codemirror/lang-css@6.3.1)(@ember/test-helpers@5.8.0(@babel/core@7.29.0(supports-color@8.1.1))(@glint/template@1.11.2)(supports-color@8.1.1))(@lezer/javascript@1.5.4)(@lezer/lr@1.4.8)(encoding@0.1.13)(rollup@4.60.0)(supports-color@8.1.1)(typescript@5.9.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.9.1)(@types/node@25.5.0)(terser@5.46.1)(yaml@2.8.3)):
+  kolay@6.1.0(@babel/core@7.29.0(supports-color@8.1.1))(@codemirror/lang-css@6.3.1)(@ember/test-helpers@5.8.0(@babel/core@7.29.0(supports-color@8.1.1))(@glint/template@1.11.2)(supports-color@8.1.1))(@lezer/javascript@1.5.4)(@lezer/lr@1.4.8)(encoding@0.1.13)(rollup@4.60.0)(supports-color@8.1.1)(typescript@5.9.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.9.1)(@types/node@25.5.0)(terser@5.46.1)(yaml@2.8.3)):
     dependencies:
       '@11ty/gray-matter': 3.1.1
       '@ember/test-waiters': 4.1.2(supports-color@8.1.1)
