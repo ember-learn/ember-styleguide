@@ -14,7 +14,10 @@ export default defineConfig({
       'ember-styleguide': resolve(import.meta.dirname, '../src'),
     },
   },
-  publicDir: '../public',
+  /**
+   * The demos link images such as /ember-logo.png.
+   */
+  publicDir: '../src/assets',
   plugins: [
     hbs(),
     ember(),
@@ -39,5 +42,10 @@ export default defineConfig({
   ],
   optimizeDeps: {
     exclude: ['kolay'],
+    /**
+     * remark-frontmatter uses a CommonJS dependency, which the dev server
+     * can only load when it is pre-bundled. kolay itself is excluded.
+     */
+    include: ['kolay > remark-frontmatter'],
   },
 });
