@@ -356,6 +356,9 @@ importers:
       ember-strict-application-resolver:
         specifier: ^0.1.0
         version: 0.1.1(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1)
+      ember-styleguide:
+        specifier: workspace:*
+        version: link:..
       kolay:
         specifier: ^6.1.0
         version: 6.1.0(@babel/core@7.29.0(supports-color@8.1.1))(@codemirror/lang-css@6.3.1)(@ember/test-helpers@5.8.0(@babel/core@7.29.0(supports-color@8.1.1))(@glint/template@1.11.2)(supports-color@8.1.1))(@lezer/javascript@1.5.4)(@lezer/lr@1.4.8)(encoding@0.1.13)(rollup@4.60.0)(supports-color@8.1.1)(typescript@5.9.3)(vite@8.0.3(@emnapi/core@1.9.1)(@emnapi/runtime@1.9.1)(@types/node@25.5.0)(terser@5.46.1)(yaml@2.8.3))

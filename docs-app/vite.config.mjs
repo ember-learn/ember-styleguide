@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
-import { extensions, ember, hbs } from '@embroider/vite';
+import { assets, extensions, ember, hbs } from '@embroider/vite';
 import { babel } from '@rollup/plugin-babel';
 import { docs } from 'kolay/vite';
 import rehypeShiki from '@shikijs/rehype';
@@ -14,13 +14,14 @@ export default defineConfig({
       'ember-styleguide': resolve(import.meta.dirname, '../src'),
     },
   },
-  /**
-   * The demos link images such as /ember-logo.png.
-   */
-  publicDir: '../src/assets',
   plugins: [
     hbs(),
     ember(),
+    /**
+     * Serves the public-assets of the addon, such as /ember-logo.png,
+     * which the demos link.
+     */
+    assets(),
     docs({
       rehypePlugins: [
         [

@@ -25,6 +25,7 @@
     "ember-primitives": "^0.71.0",
     "ember-source": "^7.5.0",
     "ember-strict-application-resolver": "^0.1.0",
+    "ember-styleguide": "workspace:*",
     "kolay": "^6.1.0",
     "shiki": "^4.0.2",
     "vite": "^8.0.3"
